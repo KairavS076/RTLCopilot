@@ -3,6 +3,9 @@
 **AI-assisted RTL design tool. Draw circuits visually, describe them in plain English, simulate, and take your design all the way to GDS — on your desktop.**
 
 > RTLCopilot was created by [Suchit Tilak](https://github.com/Suchit18).
+> ## My Contribution
+
+I contributed a **CORDIC vector rotation block** to this project. The contribution was reviewed and merged in [Pull Request #10](https://github.com/rtlcopilot/RTLCopilot/pull/10).
 
 ---
 
